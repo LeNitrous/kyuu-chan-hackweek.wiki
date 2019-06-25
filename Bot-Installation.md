@@ -16,7 +16,9 @@
     - `bot_token` is provided by Discord.
     - `bot_adminRole` is the role name used to lookup for game master commands.
     - `google_token` is provided by Google. Make sure you have YouTube API permissions.
-6. Launch the bot using `npm run start`
+6. Grab and install FFMpeg Static binaries and drop them on the root folder of the bot.
+    - You can also do `npm i -s ffmpeg-binaries` as an alternative.
+7. Launch the bot using `npm run start`
 
 ## Guild Setup
 1. Invite your bot to the server. Anyone with the role name defined in the config will have the bot's admin commands.
