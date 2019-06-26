@@ -8,5 +8,5 @@
 - Likely because we can't find a music track for it.
 #### Why are some titles playing the wrong music?
 - Likely the nature of how YouTube search works. It just happens. It's not perfect.
-#### Why is the bot delayed or sometimes playing inaudible music?
-- It most likely is related to your bandwidth. I suggest finding a hosting service.
+#### Why is the bot playing the wrong music/nightcore/remix?
+- It tried to get the most relevant result on YouTube.
