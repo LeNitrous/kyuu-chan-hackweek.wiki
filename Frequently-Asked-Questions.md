@@ -10,3 +10,5 @@
 - Likely the nature of how YouTube search works. It just happens. It's not perfect.
 #### Why is the bot playing the wrong music/nightcore/remix?
 - It tried to get the most relevant result on YouTube.
+#### I'm getting an error saying I reached my quota.
+- The YouTube Data API only has a quota of 10000 requests a day and resets 00:00 PDT. You'll have to wait it out.
