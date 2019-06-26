@@ -8,7 +8,8 @@ Reset all quiz settings and channels to default.
 Set a quiz setting
    - `season` is when an anime aired. Example: "Spring 2019"
    - `rounds` a number of rounds to be played.
-   - `timer` how long a round should last.
+   - `timer` a number how long a round should last.
+   - `dupes` a boolean whether to allow repetition.
 ### settings
 Shows the current quiz settings
 ### setup
