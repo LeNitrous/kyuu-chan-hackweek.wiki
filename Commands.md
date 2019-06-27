@@ -2,6 +2,8 @@ All commands must be preceded by the prefix set in the configuration.
 
 ### help
 Shows a link to this page.
+### host
+Gets the current host of an active game.
 ### reset
 Reset all quiz settings and channels to default.
 ### set
@@ -17,4 +19,4 @@ Sets the current text channel where it was sent and the current voice channel wh
 ### start
 Starts a game.
 ### stop
-Forcefully ends a game.
+Forcefully ends a game. Only the host can stop a game.
