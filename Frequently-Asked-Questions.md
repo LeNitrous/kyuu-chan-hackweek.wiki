@@ -13,6 +13,12 @@
 - It tried to get the most relevant result on YouTube.
 #### I inputted the right title but it still came out wrong!
 - Answers are based on keywords. The longer the title is, the more keywords you have to provide to get a match.
+    - For example: "5-toubun no Hanayome" can be the following answers below:
+         - gotoubun no hanayome
+         - quintessential quintuplets
+         - gotoubun
+         - 5toubun
+#### 
 ## Hosting
 #### I'm getting an error saying I reached my quota.
 - The YouTube Data API only has a quota of 10000 requests a day and resets 00:00 PDT. You'll have to wait it out.
