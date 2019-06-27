@@ -12,12 +12,15 @@
 #### Why is the bot playing the wrong music/nightcore/remix?
 - It tried to get the most relevant result on YouTube.
 #### I inputted the right title but it still came out wrong!
-- Answers are based on keywords. The longer the title is, the more keywords you have to provide to get a match.
+- Answers are based on keywords. **The longer the title is, the more keywords you have to provide** to get a match.
     - For example: "5-toubun no Hanayome" can be the following answers below:
          - gotoubun no hanayome
          - quintessential quintuplets
          - gotoubun
          - 5toubun
+    - Another Example: "Boruto: The Next Generations" can't be "Boruto" due to the title being too general. It will accept alternate answers like:
+         - boruto next gen
+         - boruto generations
 #### 
 ## Hosting
 #### I'm getting an error saying I reached my quota.
