@@ -21,6 +21,7 @@
     - Another Example: "Boruto: The Next Generations" can't be "Boruto" due to the title being too general. It will accept alternate answers like:
          - boruto next gen
          - boruto generations
+    - **tl;dr**: Make sure your answer is as close as to any official title as possible.
 #### 
 ## Hosting
 #### I'm getting an error saying I reached my quota.
