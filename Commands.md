@@ -7,6 +7,13 @@ Gets the current host of an active game.
 ### reset
 Reset all quiz settings and channels to default.
 ### set
+Usage: `set <property> <value>`
+
+Example: 
+   - "set season spring 2019"
+   - "set rounds 10"
+   - "set dupes false"
+
 Set a quiz setting
    - `season` is when an anime aired. Example: "Spring 2019"
    - `rounds` a number of rounds to be played.
